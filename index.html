@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kellanova - Cereales Kellogg's</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">Kellanova</div>
+        <div class="navbar-menu">
+            <a href="#productos">Productos</a>
+            <a href="#opiniones">Opiniones</a>
+            <a href="#contacto">Contacto</a>
+            <a href="#suscripcion">Suscripción</a>
+            <!-- Botón para ir al jueguito -->
+            <button onclick="window.location.href='juego.html'" class="cart-button">🎮 Juega un juego!</button>
+            <button id="toggle-cart" class="cart-button">🛒 Carrito</button>
+        </div>
+    </nav>
+
+    <div class="carousel">
+        <div class="carousel-item active">
+            <video autoplay muted loop>
+                <source src="./images/video.mp4" type="video/mp4">
+                Tu navegador no soporta videos HTML5.
+            </video>
+        </div>
+        <div class="carousel-item" style="background-image: url('./images/portada.png');"></div>
+        <button class="carousel-prev">‹</button>
+        <button class="carousel-next">›</button>
+    </div>
+    
+
+    <section id="productos" class="product-grid"></section>
+    <section id="opiniones" class="opiniones">
+        <h2>Opiniones de nuestros clientes</h2>
+        <div class="opinion">
+            <p>“¡Me encantan los cereales Kellanova! Son mi desayuno favorito.” - Fulanita.</p>
+        </div>
+        <div class="opinion">
+            <p>“Los mejores cereales que he probado. ¡Altamente recomendados!” - Fulanito.</p>
+        </div>
+    </section>
+    <section id="suscripcion" class="suscripcion">
+        <h2>Suscríbete a nuestras ofertas</h2>
+        <form id="subscribe-form">
+            <input type="email" placeholder="Tu correo electrónico" required>
+            <button type="submit">Suscribirse</button>
+        </form>
+    </section>
+    <section id="contacto" class="contact">
+        <h2>Contacto</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu correo electrónico" required>
+            <textarea placeholder="Tu mensaje" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-content">
+            <h3>Carrito de Compras</h3>
+            <ul id="cart-items"></ul>
+            <p id="total-price">Total: $0.00</p>
+            <button id="checkout" class="checkout-btn">Checkout</button>
+            <button id="close-cart" class="close-cart">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Qué Cereal de Kellogg's Eres? - Kellanova</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-brand">Kellanova</div>
+        <div class="navbar-menu">
+            <a href="index.html">Volver a la Tienda</a>
+        </div>
+    </nav>
+
+    <div class="quiz-container">
+        <h1>¿Qué Cereal de Kellogg's Eres?</h1>
+        <div id="quiz">
+            <!-- Pregunta 1 -->
+            <div class="question">
+                <h2>¿Cuál es tu sabor favorito?</h2>
+                <button class="answer" data-score="1">Dulce</button>
+                <button class="answer" data-score="2">Chocolate</button>
+                <button class="answer" data-score="3">Frutal</button>
+                <button class="answer" data-score="4">Natural</button>
+            </div>
+
+            <!-- Pregunta 2 -->
+            <div class="question">
+                <h2>¿Cuál es tu actividad favorita en la mañana?</h2>
+                <button class="answer" data-score="1">Hacer ejercicio</button>
+                <button class="answer" data-score="2">Leer un libro</button>
+                <button class="answer" data-score="3">Ver las noticias</button>
+                <button class="answer" data-score="4">Preparar un buen desayuno</button>
+            </div>
+
+            <!-- Pregunta 3 -->
+            <div class="question">
+                <h2>¿Cómo prefieres tu desayuno?</h2>
+                <button class="answer" data-score="1">Con leche fría</button>
+                <button class="answer" data-score="2">Con leche caliente</button>
+                <button class="answer" data-score="3">Con frutas</button>
+                <button class="answer" data-score="4">Con yogur</button>
+            </div>
+
+            <!-- Botón para mostrar el resultado -->
+            <button id="show-result" class="result-button">Ver Resultado</button>
+
+            <!-- Sección de resultado -->
+            <div id="result" class="result">
+                <h2>¡Eres un...</h2>
+                <p id="cereal-result"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="juego.js"></script>
+</body>
+</html>
